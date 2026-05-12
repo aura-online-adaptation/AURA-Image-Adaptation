@@ -1,0 +1,24 @@
+name: tta
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - yacs
+      - iopath
+      - robustbench
+      - open_clip_torch
+      - webdataset
+      - git+https://github.com/fra31/auto-attack
+      - torch
+      - torchvision
+      - timm
+      - numpy
+      - matplotlib
+      - tqdm
+      - einops
+      - Pillow
+      - packaging

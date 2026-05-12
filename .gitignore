@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Data
+data/
+cifar-10-python.tar.gz
+cifar-10-batches-py/
+cifar-100-python/
+*.tar.gz
+
+# Checkpoints / model weights
+ckpt/
+*.pt
+*.pth
+*.ckpt
+
+# Experiment outputs
+logs/
+output/
+outputs/
+results/
+*.log
+*.npy
+*.npz
+*.pkl
+*.jsonl
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
