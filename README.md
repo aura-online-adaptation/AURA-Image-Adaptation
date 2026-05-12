@@ -87,6 +87,11 @@ The `gradual_mixed_corruption` setting defines a non-stationary test stream with
 
 This protocol is controlled by the set of active corruptions, their severity, the number of frames in the stream, and the schedule used to update the mixture weights over time.
 
+Data generation illustration at time $t$ for corruption set of size 2:
+<p align="center">
+  <img src="figures/gradual_mixed_corruption.png" width="420">
+</p>
+
 Key configuration parameters in `cfg.MIXED_GRADUAL`:
 
 - `CORRUPTION_TYPES`: corruption types included in the mixture.
